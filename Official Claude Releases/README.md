@@ -10,16 +10,17 @@ The status section below is updated by a daily GitHub Action.
 
 ### 🔄 Last Sync
 
-- **UTC**: `2026-12-11 15:04:08 UTC`
-- **Europe/Oslo**: `2026-12-11 16:04:08 CET`
-- **Workflow Run**: [#375](https://github.com/GauraveryAroran/claude-code-guide/actions/runs/48809125841)
+- **UTC**: `2026-12-12 14:47:05 UTC`
+- **Europe/Oslo**: `2026-12-12 15:47:05 CET`
+- **Workflow Run**: [#376](https://github.com/GauraveryAroran/claude-code-guide/actions/runs/48987348243)
 
 ### ✅ Files Updated This Run
 
-- **CHANGELOG.md**: +108 / -0
-**Total changes**: +108 / -0 lines
+- **CHANGELOG.md**: +86 / -0
+**Total changes**: +86 / -0 lines
 
 <!-- sync-status:end -->
+
 
 
 
